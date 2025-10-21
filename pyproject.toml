@@ -1,0 +1,11 @@
+[project]
+name = "prod-fs-v2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.0.0a15",
+    "langchain-anthropic>=1.0.0a5",
+    "langchain-openai>=1.0.0a4",
+]
